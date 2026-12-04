@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mis hábitos de estudio: ¿cómo soy como estudiante?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#29364d;background:linear-gradient(135deg,#edf8f5,#f3effb);line-height:1.6}
+header{text-align:center;padding:55px 20px;background:#dcefe9;border-radius:0 0 30px 30px}
+header span{background:white;padding:7px 15px;border-radius:20px;color:#315b8a}
+h1{font-size:clamp(2rem,5vw,3rem);max-width:800px;margin:22px auto 12px}
+header p{max-width:650px;margin:auto}
+main{max-width:900px;margin:30px auto;padding:0 18px 50px}
+section{background:#fff;padding:25px;margin:22px 0;border-radius:20px;box-shadow:0 5px 20px #26375012}
+h2{color:#315b8a;margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.card{padding:18px;border-radius:15px;background:#e4f4ed}
+.card:nth-child(2){background:#eee9fa}
+.card:nth-child(3){background:#fff0e5}
+.card h3{margin-top:0}
+.question{padding:15px 0;border-bottom:1px solid #e5e8ed}
+.question p{font-weight:bold}
+label{display:block;padding:8px;margin:5px 0;border:1px solid #e1e5ec;border-radius:10px;cursor:pointer}
+label:hover{background:#f2f6fa}
+input{accent-color:#315b8a}
+button{background:#315b8a;color:white;border:0;border-radius:25px;padding:12px 22px;font-size:16px;cursor:pointer}
+#result{display:none;background:#e4f4ed;padding:18px;border-radius:14px;margin-top:18px}
+.small{font-size:.9rem;color:#59677d}
+a{color:#315b8a}
+footer{text-align:center;padding:20px;color:#59677d}
+</style>
+</head>
+<body>
+<header>
+<span>Conócete · Reflexiona · Mejora</span>
+<h1>Mis hábitos de estudio: ¿cómo soy como estudiante?</h1>
+<p>Reconocer cómo estudiamos es el primer paso para descubrir qué nos funciona y qué podemos cambiar para aprender mejor.</p>
+</header>
+<main>
+<section>
+<h2>¿Qué son los hábitos de estudio?</h2>
+<p>Son acciones y rutinas que realizamos cuando aprendemos: organizar nuestros materiales, elegir un espacio, distribuir el tiempo, concentrarnos y repasar. Cuando practicamos hábitos positivos con constancia, estudiar puede ser más sencillo y organizado.</p>
+<p>No se trata de ser un estudiante perfecto. Se trata de identificar nuestras fortalezas y elegir pequeños cambios que podamos mantener.</p>
+</section>
+<section>
+<h2>Tres aspectos que puedes observar</h2>
+<div class="cards">
+<div class="card"><h3>Organización</h3><p>¿Planeas tus tareas? ¿Preparas tus materiales y decides qué actividad harás primero?</p></div>
+<div class="card"><h3>Concentración</h3><p>¿Puedes enfocarte durante un periodo de tiempo? ¿Qué distractores puedes reducir?</p></div>
+<div class="card"><h3>Constancia</h3><p>¿Estudias poco a poco o dejas todo para el último momento? ¿Qué rutina podrías mantener?</p></div>
+</div>
+</section>
+<section>
+<h2>¿Cómo son mis hábitos de estudio?</h2>
+<p>Lee cada pregunta y selecciona la respuesta que más se parezca a lo que haces habitualmente. Esta actividad no es un examen ni una calificación.</p>
+<form id="quiz">
+<div class="question"><p>1. ¿Cómo organizas tus tareas escolares?</p>
+<label><input type="radio" name="q1" value="2" required> Anoto lo que tengo que hacer y organizo cuándo realizarlo.</label>
+<label><input type="radio" name="q1" value="1"> A veces organizo mis tareas, pero no siempre lo cumplo.</label>
+<label><input type="radio" name="q1" value="0"> Generalmente las hago cuando recuerdo o cuando ya urge entregarlas.</label></div>
+<div class="question"><p>2. Cuando llega el momento de estudiar, ¿qué haces?</p>
+<label><input type="radio" name="q2" value="2" required> Busco un espacio y preparo lo que necesito.</label>
+<label><input type="radio" name="q2" value="1"> Estudio donde puedo, aunque haya algunas distracciones.</label>
+<label><input type="radio" name="q2" value="0"> Me cuesta empezar porque no tengo un lugar o momento definido.</label></div>
+<div class="question"><p>3. ¿Qué haces cuando algo te distrae?</p>
+<label><input type="radio" name="q3" value="2" required> Intento apartar la distracción y regresar a mi actividad.</label>
+<label><input type="radio" name="q3" value="1"> A veces logro volver a concentrarme.</label>
+<label><input type="radio" name="q3" value="0"> Me cuesta retomar lo que estaba haciendo.</label></div>
+<div class="question"><p>4. ¿Con qué frecuencia repasas lo aprendido?</p>
+<label><input type="radio" name="q4" value="2" required> Repaso con frecuencia, aunque sea por periodos cortos.</label>
+<label><input type="radio" name="q4" value="1"> Repaso principalmente cuando se acerca un examen.</label>
+<label><input type="radio" name="q4" value="0"> Casi nunca repaso después de clase.</label></div>
+<div class="question"><p>5. ¿Qué haces cuando tienes varias tareas pendientes?</p>
+<label><input type="radio" name="q5" value="2" required> Identifico cuáles son prioritarias y avanzo poco a poco.</label>
+<label><input type="radio" name="q5" value="1"> Empiezo por alguna, pero me cuesta decidir el orden.</label>
+<label><input type="radio" name="q5" value="0"> Me siento abrumado/a y suelo dejar algunas para después.</label></div>
+<p><button type="submit">Conocer mi resultado</button></p>
+</form>
+<div id="result" role="status" aria-live="polite"></div>
+</section>
+<section>
+<h2>Un pequeño cambio puede hacer la diferencia</h2>
+<p>Después de responder, piensa en una acción concreta que puedas intentar esta semana. Por ejemplo: preparar tus materiales la noche anterior, estudiar 20 minutos sin revisar el celular o anotar tus tareas en una agenda.</p>
+<p><strong>Mi compromiso:</strong> Esta semana voy a mejorar mi hábito de __________________ haciendo __________________.</p>
+<p class="small">Recuerda: los hábitos se construyen poco a poco. Reconoce tus avances y ajusta lo que no te funcione.</p>
+</section>
+<section>
+<h2>Referencias</h2>
+<p class="small">Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., &amp; Willingham, D. T. (2013). Improving students’ learning with effective learning techniques. <em>Psychological Science in the Public Interest, 14</em>(1), 4–58. <a href="https://doi.org/10.1177/1529100612453266">Consultar referencia</a>.</p>
+<p class="small">Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. <em>Theory Into Practice, 41</em>(2), 64–70. <a href="https://doi.org/10.1207/s15430421tip4102_2">Consultar referencia</a>.</p>
+</section>
+</main>
+<footer>Material educativo · Unidad 1: Identificación de hábitos de estudio</footer>
+<script>
+document.getElementById('quiz').addEventListener('submit',function(e){
+e.preventDefault();
+let score=0;
+const data=new FormData(this);
+for(let i=1;i<=5;i++)score+=Number(data.get('q'+i));
+let title,msg;
+if(score>=8){title='¡Tienes una buena base!';msg='Ya practicas varios hábitos positivos. Identifica cuál te gustaría fortalecer para mantener tus avances.';}
+else if(score>=4){title='¡Vas construyendo tus hábitos!';msg='Tienes algunas prácticas positivas y otras que puedes mejorar. Elige un cambio pequeño y realista para comenzar.';}
+else{title='¡Este es un buen punto de partida!';msg='Has identificado áreas que necesitan atención. Comienza con una rutina sencilla y pide apoyo si lo necesitas.';}
+const box=document.getElementById('result');
+box.innerHTML='<h3>'+title+'</h3><p>'+msg+'</p><p><strong>Recuerda:</strong> este resultado es una guía para reflexionar, no una calificación.</p>';
+box.style.display='block';
+box.scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>
